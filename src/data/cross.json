@@ -1,43 +1,129 @@
 {
     "data" : [
-        ["R" , "U"],
-        ["R" , "U" , "R'"],
-        ["R" , "U" , "R2"],
-        ["R" , "U2" , "R'"],
-        ["R" , "U" , "R'" , "U"],
-        ["R" , "U" , "R'" , "U'"],
-        ["R" , "U", "R2" , "U'"],
-        ["R" , "U'"],
-        ["R" , "U2"],
-        ["R" , "U'" , "R'"],
-        ["R" , "U2" , "R`"],
-        ["R" , "U'", "R'" , "U'"],
-        ["R'" , "U"],
-        ["R'" , "U2"],
-        ["R'" , "U" , "R"],
-        ["R'" , "U2" , "R"],
-        ["R'" , "U", "R'"],
-        ["R" , "U2" , "R'"],
-        ["R'" , "U'"],
-        ["R'" , "U'" , "R"],
-        ["R'" , "U'" , "R" , "U"],
-        ["R'" , "U'" , "R" , "U'"],
-        ["R2" , "U"],
-        ["R2" , "U'"],
-        ["R2" , "U2"],
-        ["R'" , "F", "R" , "F'"],
-        ["R'" , "F"],
-        ["R" , "F'"],
-        ["R2" , "U" , "R'"],
-        ["M'"],
-        ["M"],
-        ["M'" , "U"],
-        ["M'" , "U2"],
-        ["M2"],
-        ["M2" , "U2"],
-        ["M'" , "U" , "M"],
-        ["M'" , "U'"],
-        ["M'" , "U" , "M"],
-        ["M" , "U"]
+        {
+            "title" : "Cross",
+            "algos" : [
+                {
+                    "name" : "White top edge with center fold front",
+                    "img" : "/imgs/Cross/White top edge with center fold front.png",
+                    "algo" : {
+                        "toComplete" : ["M'", "U2" ,"M"],
+                        "toMake" : ["M'", "U2'" ,"M"]
+                    }
+                },
+                {
+                    "name" : "White top edge with center fold back",
+                    "img" : "/imgs/Cross/White top edge with center fold back.png",
+                    "algo" : {
+                        "toComplete" : ["M" , "U2" , "M'"],
+                        "toMake" : ["M" , "U2'" , "M'"]
+                    }
+                },
+                {
+                    "name" : "White right for front",
+                    "img" : "/imgs/Cross/White right for front.png",
+                    "algo" : {
+                        "toComplete" : ["M'", "U" ,"M"],
+                        "toMake" : ["M'", "U'" ,"M"]
+                    }
+                },
+                {
+                    "name" : "White right for front",
+                    "img" : "/imgs/Cross/White right for front.png",
+                    "algo" : {
+                        "toComplete" : ["Lw'", "U" ,"Lw"],
+                        "toMake" : ["Lw'", "U'", "Lw"]
+                    }
+                },
+                {
+                    "name" : "White left for front",
+                    "img" : "/imgs/Cross/White left for front.png",
+                    "algo" : {
+                        "toComplete" : ["M'" , "U'" , "M"],
+                        "toMake" : ["M'" , "U" , "M"]
+                    }
+                },
+                {
+                    "name" : "White left for front",
+                    "img" : "/imgs/Cross/White left for front.png",
+                    "algo" : {
+                        "toComplete" : ["Rw" , "U'" , "Rw'"],
+                        "toMake" : ["Rw" , "U" , "Rw'"]
+                    }
+                },
+                {
+                    "name" : "White left for back",
+                    "img" : "/imgs/Cross/White left for back.png",
+                    "algo" : {
+                        "toComplete" : ["M" , "U" , "M'"],
+                        "toMake" : ["M" , "U'" , "M'"]
+                    }
+                },
+                {
+                    "name" : "White left for back",
+                    "img" : "/imgs/Cross/White left for back.png",
+                    "algo" : {
+                        "toComplete" : ["Rw'" , "U" , "Rw"],
+                        "toMake" : ["Rw'" , "U'" , "Rw"]
+                    }
+                },
+                {
+                    "name" : "White right for back",
+                    "img" : "/imgs/Cross/White right for back.png",
+                    "algo" : {
+                        "toComplete" : ["M" , "U'" , "M'"],
+                        "toMake" : ["M" , "U" , "M'"]
+                    }
+                },
+                {
+                    "name" : "White right for back",
+                    "img" : "/imgs/Cross/White right for back.png",
+                    "algo" : {
+                        "toComplete" : ["Lw" , "U'" , "Lw'"],
+                        "toMake" : ["Lw" , "U" , "Lw'"]
+                    }
+                },
+                {
+                    "name" : "ddddd",
+                    "img" : "/imgs/Cross/ddddd.png",
+                    "algo" : {
+                        "toComplete" : ["L'" , "Uw'" , "L" , "Uw"],
+                        "toMake" : ["Uw'" , "L'" , "Uw" , "L"]
+                    }
+                },
+                {
+                    "name" : "ddddd",
+                    "img" : "/imgs/Cross/ddddd.png",
+                    "algo" : {
+                        "toComplete" : ["R" , "Uw" , "R'" , "Uw'"],
+                        "toMake" : ["Uw" , "R" , "Uw'" , "R'"]
+                    }
+                },
+                {
+                    "name" : "ddddd",
+                    "img" : "/imgs/Cross/ddddd.png",
+                    "algo" : {
+                        "toComplete" : [],
+                        "toMake" : []
+                    }
+                },
+                {
+                    "name" : "ddddd",
+                    "img" : "/imgs/Cross/ddddd.png",
+                    "algo" : {
+                        "toComplete" : [],
+                        "toMake" : []
+                    }
+                },
+                {
+                    "name" : "ddddd",
+                    "img" : "/imgs/Cross/ddddd.png",
+                    "algo" : {
+                        "toComplete" : [],
+                        "toMake" : []
+                    }
+                }
+            ]
+        }
     ]
 }

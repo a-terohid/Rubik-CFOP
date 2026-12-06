@@ -33,7 +33,7 @@ export const CubeViewer = ({
       visualization: visualization || "3D",
       background: "none",
       controlPanel: "none",
-      experimentalSetupAlg: scramble || "x2", 
+      experimentalSetupAlg: scramble || "x2",
     });
 
     containerRef.current.innerHTML = "";

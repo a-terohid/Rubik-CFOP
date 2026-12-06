@@ -102,8 +102,8 @@
                     }
                 },
                 {
-                    "name" : "Mode y",
-                    "img" : "/imgs/PLL/Edges and corners/Mode y.png",
+                    "name" : "Mode (y)",
+                    "img" : "/imgs/PLL/Edges and corners/Mode (y).png",
                     "algo" : {
                         "toComplete" : ["F" , "R", "U'" ,"R'" , "U'" ,"R" , "U" ,"R'" , "F'" , "R" , "U" ,"R'" , "U'" , "R'" ,"F" , "R" , "F'"],
                         "toMake" : ["F" , "R'" ,"F'" , "R", "U" ,"R" , "U'" , "R'" , "F" , "R" , "U'" , "R'" ,"U" ,"R" ,"U" , "R'" , "F'"]
