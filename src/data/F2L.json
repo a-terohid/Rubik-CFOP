@@ -5,7 +5,7 @@
             "algos" : [
                 {
                     "name" : "White right top edge, opposite colors",
-                    "img" : "/imgs/F2l/Basic cases/White right top edge, opposite colors.png",
+                    "img" : "/imgs/F2l/Basic cases/White right top edge - opposite colors.png",
                     "algo" : {
                         "toComplete" : ["R", "U" ,"R'"],
                         "toMake" : ["R", "U'" ,"R'"]
@@ -29,7 +29,7 @@
                 },
                 {
                     "name" : "White right top edge attached, colors match",
-                    "img" : "/imgs/F2l/Basic cases/White right top edge attached, colors match.png",
+                    "img" : "/imgs/F2l/Basic cases/White right top edge attached - colors match.png",
                     "algo" : {
                         "toComplete" : ["Dw'", "L'" ,"U", "L"],
                         "toMake" : ["F'", "U'" ,"F", "U"]
@@ -74,7 +74,7 @@
                 },
                 {
                     "name" : "White right top edge attached, opposite colors",
-                    "img" : "/imgs/F2l/Corner and edge in top/White right top edge attached, opposite colors.png",
+                    "img" : "/imgs/F2l/Corner and edge in top/White right top edge attached - opposite colors.png",
                     "algo" : {
                         "toComplete" : ["Dw","R'","U2","R","Dw'","R","U","R'"],
                         "toMake" : ["R'","U'","R2","U'","R2","U2","R"]
@@ -90,7 +90,7 @@
                 },
                 {
                     "name" : "White right top edge attached, colors match",
-                    "img" : "/imgs/F2l/Corner and edge in top/White right top edge attached, colors match.png",
+                    "img" : "/imgs/F2l/Corner and edge in top/White right top edge attached - colors match.png",
                     "algo" : {
                         "toComplete" : ["R","U","R'","U2","R","U'","R'","Dw'","L'","U","L"],
                         "toMake" : ["F'","U","F","U2","R","U","R'"]
@@ -143,7 +143,7 @@
             "algos" : [
                 {
                     "name" : "White top, top edge sticking, opposite colors",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top, top edge sticking, opposite colors.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top - top edge sticking - opposite colors.png",
                     "algo" : {
                         "toComplete" : ["U'", "R", "U'" , "R'" , "U2" , "R", "U2" , "R'", "U" , "R" , "U'" , "R'"],
                         "toMake" : ["R" , "U'" , "R'" , "U" , "R" , "U2" , "R'"]
@@ -151,7 +151,7 @@
                 },
                 {
                     "name" : "White top, top edge attached, colors agree",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top, top edge attached, colors agree.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top - top edge attached - colors agree.png",
                     "algo" : {
                         "toComplete" : ["Dw", "R'","U'","R", "U'", "R'" , "U", "R", "B", "U2" , "B'"],
                         "toMake" : ["R2", "U" , "R'", "U" , "R" , "U2" , "R2" ,"U2"]
@@ -159,7 +159,7 @@
                 },
                 {
                     "name" : "White top top edge colors agree right",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top top edge colors agree right.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top top edge colors agree right.png",
                     "algo" : {
                         "toComplete" : ["U" , "R","U2","R'","U","R","U'","R'"],
                         "toMake" : ["R","U","R'","U'","R","U2","R'","U'"]
@@ -167,7 +167,7 @@
                 },
                 {
                     "name" : "White top top edge colors opposite left",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top top edge colors opposite left.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top top edge colors opposite left.png",
                     "algo" : {
                         "toComplete" : ["Dw'","L'","U2", "L", "U'","L'","U","L"],
                         "toMake" : ["F'", "U'", "F", "U" ,"F'" ,"U2","F","U"]
@@ -175,7 +175,7 @@
                 },
                 {
                     "name" : "White top top edge colors agree left",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top top edge colors agree left.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top top edge colors agree left.png",
                     "algo" : {
                         "toComplete" : ["U2", "R", "U" , "R'", "U" , "R", "U'","R'"],
                         "toMake" : ["R", "U", "R'", "U'" , "R", "U'" , "R'" , "U2"]
@@ -183,7 +183,7 @@
                 },
                 {
                     "name" : "White top top edge colors opposite right",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top top edge colors opposite right.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top top edge colors opposite right.png",
                     "algo" : {
                         "toComplete" : ["y'", "U2" , "R'", "U'", "R", "U'", "R'", "U" , "R"],
                         "toMake" : ["F'","U'", "F","U","F'","U" ,"F", "U2"]
@@ -191,7 +191,7 @@
                 },
                 {
                     "name" : "White top edge sticking out, colors opposite left",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top edge sticking out, colors opposite left.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top edge sticking out - colors opposite left.png",
                     "algo" : {
                         "toComplete" : ["Dw", "R'", "U", "R" , "U2" ,"R'","U2" ,"R","U'", "R'" , "U" , "R"],
                         "toMake" : ["F'", "U" , "F" , "U'" , "F'" , "U2" , "F"]
@@ -199,7 +199,7 @@
                 },
                 {
                     "name" : "White top top edge glued colors agree right",
-                    "img" : "/imgs/F2l/Corner pointing up, edge in top/White top top edge glued colors agree right.png",
+                    "img" : "/imgs/F2l/Corner pointing up - edge in top/White top top edge glued colors agree right.png",
                     "algo" : {
                         "toComplete" : ["U'", "R" , "U'" , "R'" , "Dw'" , "L'" , "U'", "L" , "U'" , "L'" , "U" , "L"],
                         "toMake" : ["F2" , "U'" , "F" , "U'", "F'" , "U2" , "F2" , "U2"]
@@ -212,7 +212,7 @@
             "algos" : [
                 {
                     "name" : "Right edge white top right opposite colors",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/Right edge white top right opposite colors.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/Right edge white top right opposite colors.png",
                     "algo" : {
                         "toComplete" : ["Dw" , "R'", "U", "R" ,"U2", "R'" ,"U" ,"R"],
                         "toMake" : ["F'", "U'", "F" , "U2", "F'" , "U'" , "F" , "U'"]
@@ -220,7 +220,7 @@
                 },
                 {
                     "name" : "White straight edge facing up, colors match",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/White straight edge facing up, colors match.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/White straight edge facing up - colors match.png",
                     "algo" : {
                         "toComplete" : ["U'" , "R" , "U'" , "R'" , "U2" , "R" , "U'" , "R'"],
                         "toMake" : ["R" , "U" , "R'" , "U2" , "R" , "U", "R'" , "U"]
@@ -228,7 +228,7 @@
                 },
                 {
                     "name" : "White straight edge turned",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/White straight edge turned.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/White straight edge turned.png",
                     "algo" : {
                         "toComplete" : ["Dw", "R'" , "U'" , "R" , "Dw'" , "R" , "U" , "R'"],
                         "toMake" : ["R" , "U'" , "R'","U" , "F'" , "U" , "F" , "U'"]
@@ -236,7 +236,7 @@
                 },
                 {
                     "name" : "White facing, edge turned",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/White facing, edge turned.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/White facing - edge turned.png",
                     "algo" : {
                         "toComplete" : ["U'" , "R" , "U" , "R'" , "Dw" , "R'" , "U'" , "R"],
                         "toMake" : ["F'" , "U" , "F" , "U'" , "R" ,"U'" ,"R'" , "U"]
@@ -244,7 +244,7 @@
                 },
                 {
                     "name" : "White on top of the edge of the seat",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/White on top of the edge of the seat.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/White on top of the edge of the seat.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "Dw" , "R'" , "U" , "R"],
                         "toMake" : ["R" , "B'" , "R" , "B" , "R'" , "U" , "R'"]
@@ -252,7 +252,7 @@
                 },
                 {
                     "name" : "White top right edge, opposite colors",
-                    "img" : "/imgs/F2l/Corner in top, edge in middle/White top right edge, opposite colors.png",
+                    "img" : "/imgs/F2l/Corner in top - edge in middle/White top right edge - opposite colors.png",
                     "algo" : {
                         "toComplete" : [ "(" , "U" , "R" , "U'" , "R'" , ")" , "* 3"],
                         "toMake" : ["R" , "U'" , "R'" , "U" , "R" , "U'" , "R'" , "U" , "R" , "U'" , "R'"]
@@ -265,7 +265,7 @@
             "algos" : [
                 {
                     "name" : "Right corner, top left edge",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Right corner, top left edge.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Right corner - top left edge.png",
                     "algo" : {
                         "toComplete" : ["U" , "R" , "U'" , "R'" , "U'" , "F'" ,"U" , "F"],
                         "toMake" : ["F'" , "U'" , "F" ,"U" , "R" ,"U" , "R'"  , "U'"]
@@ -273,7 +273,7 @@
                 },
                 {
                     "name" : "Right corner, top right edge",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Right corner, top right edge.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Right corner - top right edge.png",
                     "algo" : {
                         "toComplete" : ["U'" , "F'" , "U" , "F" , "U"  , "R" , "U'" , "R'" ],
                         "toMake" : ["R" , "U"  , "R'" ,"U'" , "F'" , "U'" , "F" , "U"]
@@ -281,7 +281,7 @@
                 },
                 {
                     "name" : "Top left edge white bottom right",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Top left edge white bottom right.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Top left edge white bottom right.png",
                     "algo" : {
                         "toComplete" : ["R" , "U2" , "R'" , "Dw" , "R'" , "U" , "R" ],
                         "toMake" : ["F'" , "U'" , "F" , "U" , "F'" , "U'" , "F" ]
@@ -289,7 +289,7 @@
                 },
                 {
                     "name" : "Top right white edge facing down",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Top right white edge facing down.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Top right white edge facing down.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "U" , "R" , "U'" , "R'"],
                         "toMake" : ["R" , "U" , "R'" , "U'" , "R" , "U" , "R'"]
@@ -297,7 +297,7 @@
                 },
                 {
                     "name" : "Top right white edge, bottom left",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Top right white edge, bottom left.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Top right white edge - bottom left.png",
                     "algo" : {
                         "toComplete" : ["R" , "U" , "R'" , "U'" , "R" , "U" , "R'"],
                         "toMake" : ["R" , "U'" , "R'" , "U" , "R" , "U'" , "R'"]
@@ -305,7 +305,7 @@
                 },
                 {
                     "name" : "Top left white edge facing down",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in top/Top left white edge facing down.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in top/Top left white edge facing down.png",
                     "algo" : {
                         "toComplete" : ["U2" , "R" , "U'" , "R'" , "y'" , "R'" , "U'" , "R"],
                         "toMake" : ["F'" , "U" , "F" , "U'" , "F'" , "U" , "F"]
@@ -318,7 +318,7 @@
             "algos" : [
                 {
                     "name" : "Right edge white bottom right opposite colors",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in middle/Right edge white bottom right opposite colors.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in middle/Right edge white bottom right opposite colors.png",
                     "algo" : {
                         "toComplete" : ["R","U" , "R'" , "U2" , "R" , "U'" , "R'" , "U" , "R" , "U" , "R'"],
                         "toMake" : ["R2" , "U2" , "R'" , "U'" , "R" , "U'" , "R'", "U2" , "R'"]
@@ -326,7 +326,7 @@
                 },
                 {
                     "name" : "Right edge white bottom left opposite colors",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in middle/Right edge white bottom left opposite colors.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in middle/Right edge white bottom left opposite colors.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "U'" , "R" , "U" , "R'" , "U2" , "R" , "U'" , "R'"],
                         "toMake" : ["R" , "U'" , "R'", "U" , "R" , "U2"  , "R'" , "U" ,"R" , "U'" ,"R'"]
@@ -334,7 +334,7 @@
                 },
                 {
                     "name" : "White rounded edge bottom right, opposite colors",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in middle/White rounded edge bottom right, opposite colors.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in middle/White rounded edge bottom right - opposite colors.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "U2" , "y'" ,"R'" , "U'" , "R" , "U'" , "R'" , "U" , "R"],
                         "toMake" : ["F'" , "L'" , "U2" , "L" , "F" , "R" , "U" , "R'"]
@@ -342,7 +342,7 @@
                 },
                 {
                     "name" : "White rolled edge facing down, matching colors",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in middle/White rolled edge facing down, matching colors.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in middle/White rolled edge facing down - matching colors.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "U'" , "R" , "U'" , "R'" , "Dw" , "R'" , "U'" , "R"],
                         "toMake" : ["R" , "U'" , "R'" , "F'" , "L'" , "U2" , "L" , "F"]
@@ -350,7 +350,7 @@
                 },
                 {
                     "name" : "Rounded edge, right corner",
-                    "img" : "/imgs/F2l/Corner in bottom, edge in middle/Rounded edge, right corner.png",
+                    "img" : "/imgs/F2l/Corner in bottom - edge in middle/Rounded edge - right corner.png",
                     "algo" : {
                         "toComplete" : ["R" , "U'" , "R'" , "Dw" , "R'" , "U2" ,"R" , "U2" ,"R'" ,"U" ,  "R"],
                         "toMake" : ["F'", "U'" ,"F" ,"U2" , "F'" , "U2" , "F" , "U'" , "R" , "U" ,"R'"]

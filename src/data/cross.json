@@ -84,43 +84,17 @@
                     }
                 },
                 {
-                    "name" : "ddddd",
-                    "img" : "/imgs/Cross/ddddd.png",
+                    "name" : "Left side, wide U'",
                     "algo" : {
                         "toComplete" : ["L'" , "Uw'" , "L" , "Uw"],
                         "toMake" : ["Uw'" , "L'" , "Uw" , "L"]
                     }
                 },
                 {
-                    "name" : "ddddd",
-                    "img" : "/imgs/Cross/ddddd.png",
+                    "name" : "Right side, wide U",
                     "algo" : {
                         "toComplete" : ["R" , "Uw" , "R'" , "Uw'"],
                         "toMake" : ["Uw" , "R" , "Uw'" , "R'"]
-                    }
-                },
-                {
-                    "name" : "ddddd",
-                    "img" : "/imgs/Cross/ddddd.png",
-                    "algo" : {
-                        "toComplete" : [],
-                        "toMake" : []
-                    }
-                },
-                {
-                    "name" : "ddddd",
-                    "img" : "/imgs/Cross/ddddd.png",
-                    "algo" : {
-                        "toComplete" : [],
-                        "toMake" : []
-                    }
-                },
-                {
-                    "name" : "ddddd",
-                    "img" : "/imgs/Cross/ddddd.png",
-                    "algo" : {
-                        "toComplete" : [],
-                        "toMake" : []
                     }
                 }
             ]

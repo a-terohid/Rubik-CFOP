@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Geist,  } from "@/src/constants/font";
+import { Geist } from "@/src/constants/font";
 import "./globals.css";
 import Footer from "@/src/components/module/Fotter"
 import Navbar from "@/src/components/module/Navbar";
+import { themeScript } from "@/src/utils/theme";
 
 
 export const metadata: Metadata = {
@@ -16,24 +17,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    // The inline script sets the theme class before React hydrates.
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#020617" />
+        <meta name="theme-color" content="#f1f5f9" suppressHydrationWarning />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className={`${Geist.className} antialiased bg-black text-slate-100`}>
+      <body className={`${Geist.className} flex min-h-screen flex-col bg-canvas text-fg antialiased`}>
         <Navbar />
-
-        {/* Global background layer */}
-        <div className="relative min-h-screen overflow-hidden
-          bg-[radial-gradient(ellipse_at_top,_#0f172a_0%,_#020617_60%,_#020617_100%)]">
-
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(56,189,248,0.06),transparent_45%)] pointer-events-none" />
-
-          <div className="relative z-10 pt-12 min-h-[80vh]">{children}</div>
-
-          <Footer />
-        </div>
+        <main className="flex-1 px-4 pb-20 pt-28 sm:pt-32">{children}</main>
+        <Footer />
       </body>
     </html>
   );

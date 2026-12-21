@@ -5,7 +5,7 @@
             "algos" : [
                 {
                     "name" : "The corners are right, the edges are wrong, symmetrical",
-                    "img" : "/imgs/PLL/Edges only/The corners are right, the edges are wrong, symmetrical.png",
+                    "img" : "/imgs/PLL/Edges only/The corners are right - the edges are wrong - symmetrical.png",
                     "algo" : {
                         "toComplete" : ["M2" , "U" , "M2" , "U2" ,"M2" , "U" , "M2" ],
                         "toMake" : ["L2" , "R2" , "D'" ,"L2" , "R2" , "U2" , "L2" , "R2" , "D'" , "L2" , "R2"]
@@ -13,7 +13,7 @@
                 },
                 {
                     "name" : "Corners are right, edges are wrong, opposite",
-                    "img" : "/imgs/PLL/Edges only/Corners are right, edges are wrong, opposite.png",
+                    "img" : "/imgs/PLL/Edges only/Corners are right - edges are wrong - opposite.png",
                     "algo" : {
                         "toComplete" : ["M2" , "U" , "M2" ,"U" , "M'" , "U2" , "M2" , "U2" , "M'" , "U2" ],
                         "toMake" : ["U2" , "R'" , "U'" , "R2" , "U" , "R" , "U" , "R'" , "U'" , "R" , "U" , "R" , "U'" , "R" , "U'" , "R'"]
@@ -87,7 +87,7 @@
                 },
                 {
                     "name" : "The entire left row, two edges and two corners, are swapped",
-                    "img" : "/imgs/PLL/Edges and corners/The entire left row, two edges and two corners, are swapped.png",
+                    "img" : "/imgs/PLL/Edges and corners/The entire left row - two edges and two corners - are swapped.png",
                     "algo" : {
                         "toComplete" : ["R" , "U" , "R'" , "F'" , "R" , "U" ,"R'" , "U'" , "R'" , "F" , "R2" , "U'" , "R'" , "U'"],
                         "toMake" : ["R" , "U2" ,"R'"  , "U'" , "R" ,"U2" , "L'" , "U" , "R'" , "U'" , "L"]
@@ -111,7 +111,7 @@
                 },
                 {
                     "name" : "The entire left block, both edges and both corners, should be swapped",
-                    "img" : "/imgs/PLL/Edges and corners/The entire left block, both edges and both corners, should be swapped.png",
+                    "img" : "/imgs/PLL/Edges and corners/The entire left block - both edges and both corners - should be swapped.png",
                     "algo" : {
                         "toComplete" : ["R'" , "U" , "R'" , "Dw'" , "R'" , "F'" , "R2" , "U'" ,"R'" , "U" , "R'", "F" ,"R", "F"],
                         "toMake" : ["R'" , "B'" , "R'" , "B" ,"R" , "B2" , "D" , "B" , "D'" , "B" , "U" ,"R" , "U'" , "R" ]
@@ -119,7 +119,7 @@
                 },
                 {
                     "name" : "The entire front row, both edges and both corners, should be replaced",
-                    "img" : "/imgs/PLL/Edges and corners/The entire front row, both edges and both corners, should be replaced.png",
+                    "img" : "/imgs/PLL/Edges and corners/The entire front row - both edges and both corners - should be replaced.png",
                     "algo" : {
                         "toComplete" : ["R'" , "U'" , "F'" ,"R" , "U" , "R'"  , "U'" , "R'" , "F" , "R2" , "U'" , "R'" , "U'" , "R" , "U" , "R'" , "U" , "R" , "U'"],
                         "toMake" : ["U" , "R2" ,"F" , "R" , "F'" , "R'" , "U'" ,"F'" , "U", "F" , "R2" ,"U" , "R'" ,"U'"  , "R" ,"U"]
@@ -127,7 +127,7 @@
                 },
                 {
                     "name" : "Front pair, right side block",
-                    "img" : "/imgs/PLL/Edges and corners/Front pair, right side block.png",
+                    "img" : "/imgs/PLL/Edges and corners/Front pair - right side block.png",
                     "algo" : {
                         "toComplete" : ["L" , "U2" , "L'" , "U2"  , "L" , "F'" , "L'", "U'" , "L" , "U" ,"L" , "F" , "L2" , "U'"],
                         "toMake" : ["U'" ,"R" , "U'" , "B" , "L'" , "B'" , "R'" , "B" , "L" , "B'" , "U'"  , "R", "U2" , "R'" , "U2"]
@@ -135,7 +135,7 @@
                 },
                 {
                     "name" : "Front pair, left right block",
-                    "img" : "/imgs/PLL/Edges and corners/Front pair, left right block.png",
+                    "img" : "/imgs/PLL/Edges and corners/Front pair - left right block.png",
                     "algo" : {
                         "toComplete" : ["R'" , "U2" , "R" ,"U2" , "R'" , "F" , "R" , "U" , "R'" , "U'" , "R'" , "F'"  , "R2" ,"U'"],
                         "toMake" : ["U" , "R2" , "F" , "R" , "U" , "R" , "U'" , "R'" ,"F'" , "R" , "U2" ,"R'" ,"U2" , "R"]
@@ -143,7 +143,7 @@
                 },
                 {
                     "name" : "The front row is complete, the rest of the blocks are complete",
-                    "img" : "/imgs/PLL/Edges and corners/The front row is complete, the rest of the blocks are complete.png",
+                    "img" : "/imgs/PLL/Edges and corners/The front row is complete - the rest of the blocks are complete.png",
                     "algo" : {
                         "toComplete" : ["R'" , "U" ,"L'" ,"U2", "R" , "U'" , "R'" , "U2" ,"L" , "R" ],
                         "toMake" : ["R2" , "D" , "R" , "D'" , "R" , "F2" ,"L'" , "U" ,"L" , "F2" , "U'"]
@@ -151,7 +151,7 @@
                 },
                 {
                     "name" : "Left pair, full front half block",
-                    "img" : "/imgs/PLL/Edges and corners/Left pair, full front half block.png",
+                    "img" : "/imgs/PLL/Edges and corners/Left pair - full front half block.png",
                     "algo" : {
                         "toComplete" : ["R2" , "Uw" , "R'" , "U" , "R'" , "U'"  , "R" ,"Uw'" , "R2" ,"y'", "R'" , "U" , "R"],
                         "toMake" : ["F'" , "U'" , "F" ,"R2" , "D" ,"B'" ,"U" , "B" , "U'" , "B" , "D'" , "R2"]
@@ -159,7 +159,7 @@
                 },
                 {
                     "name" : "Left pair, half block behind full",
-                    "img" : "/imgs/PLL/Edges and corners/Left pair, half block behind full.png",
+                    "img" : "/imgs/PLL/Edges and corners/Left pair - half block behind full.png",
                     "algo" : {
                         "toComplete" : ["R2" , "Uw'" ,"R" , "U'" , "R" , "U" , "R'" , "Uw" , "R2" , "Fw" , "R'" , "Fw'"],
                         "toMake" : ["B" , "U" , "B'" , "R2" , "D'" , "F" , "U'" , "F'" , "U" , "F'", "D", "R2"]
@@ -167,7 +167,7 @@
                 },
                 {
                     "name" : "Left pair, upper right half block complete",
-                    "img" : "/imgs/PLL/Edges and corners/Left pair, upper right half block complete.png",
+                    "img" : "/imgs/PLL/Edges and corners/Left pair - upper right half block complete.png",
                     "algo" : {
                         "toComplete" : ["R'" , "U'" , "R" , "y" ,"R2" , "Uw" ,"R'" ,"U" , "R" , "U'" ,"R" , "Uw'" , "R2" , "U2"],
                         "toMake" : ["F2" , "D" , "R'" , "U" , "R'" , "U'" , "R" , "D'" , "F2" , "L'" , "U" , "L" ,"U2"]
@@ -175,7 +175,7 @@
                 },
                 {
                     "name" : "Left pair, right bottom half block complete",
-                    "img" : "/imgs/PLL/Edges and corners/Left pair, right bottom half block complete.png",
+                    "img" : "/imgs/PLL/Edges and corners/Left pair - right bottom half block complete.png",
                     "algo" : {
                         "toComplete" : ["R" , "U" , "R'" ,"y'"  , "R2" , "Uw'" , "R" , "U'" ,"R'" , "U" , "R'" , "Uw" , "R2"],
                         "toMake" : ["F2" , "D'" , "L" , "U'" , "L" , "U" , "L'", "D" , "F2", "R" , "U'" , "R'"]

@@ -40,6 +40,7 @@ import localFont from "next/font/local";
 
  export const Vazirmatn = localFont({
     display: 'swap',
+    preload: false, // declared but not applied on any page
     variable: '--font-Vazirmatn',
     src: [
         {

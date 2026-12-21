@@ -1,10 +1,7 @@
+import HomePage from "@/src/components/template/HomePage";
 
 const Home = () => {
-  return (
-    <div className=" container">
-       home page
-    </div>
-  );
+  return <HomePage />;
 };
 
 export default Home;

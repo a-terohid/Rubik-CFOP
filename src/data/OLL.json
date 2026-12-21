@@ -39,8 +39,8 @@
                 {
                     "name" : "Positive left pair, one front and one rear",
                     "imgages" : {
-                        "shape" : "/imgs/OLL/Crosses/Positive left pair, one front and one rear/shape.png",
-                        "forAlgo" : "/imgs/OLL/Crosses/Positive left pair, one front and one rear/forAlgo.png"
+                        "shape" : "/imgs/OLL/Crosses/Positive left pair - one front and one rear/shape.png",
+                        "forAlgo" : "/imgs/OLL/Crosses/Positive left pair - one front and one rear/forAlgo.png"
                     },
                     "algo" : {
                         "toComplete" : ["R" , "U2" , "R2" , "U'" , "R2" , "U'" , "R2" , "U2" , "R"],
@@ -332,8 +332,8 @@
                 {
                     "name" : "Front pair, back row",
                     "imgages" : {
-                        "shape" : "/imgs/OLL/L Smal Shape/Front pair, back row/shape.png",
-                        "forAlgo" : "/imgs/OLL/L Smal Shape/Front pair, back row/forAlgo.png"
+                        "shape" : "/imgs/OLL/L Smal Shape/Front pair - back row/shape.png",
+                        "forAlgo" : "/imgs/OLL/L Smal Shape/Front pair - back row/forAlgo.png"
                     },
                     "algo" : {
                         "toComplete" : ["Rw'" , "U2" , "R" , "U" ,"R'" , "U'" , "R" , "U" , "R'" , "U" , "Rw"],
@@ -343,8 +343,8 @@
                 {
                     "name" : "Rear pair, front row",
                     "imgages" : {
-                        "shape" : "/imgs/OLL/L Smal Shape/Rear pair, front row/shape.png",
-                        "forAlgo" : "/imgs/OLL/L Smal Shape/Rear pair, front row/forAlgo.png"
+                        "shape" : "/imgs/OLL/L Smal Shape/Rear pair - front row/shape.png",
+                        "forAlgo" : "/imgs/OLL/L Smal Shape/Rear pair - front row/forAlgo.png"
                     },
                     "algo" : {
                         "toComplete" : ["Rw" , "U2" , "R'" , "U'" , "R" , "U" , "R'" , "U'" , "R" , "U'" , "Rw'"],

@@ -1,47 +1,46 @@
-"use client"
+import Image from 'next/image';
 import { HiArrowNarrowRight } from 'react-icons/hi';
+import type { AlgoCase } from '@/src/types/algorithm';
+import { formatAlgorithm } from '@/src/utils/formatAlgorithm';
 
-const AlgoCard = ({formula , title , algoHandler}:{formula:any , title:string , algoHandler: (data: any) => void}) => {
-    return (
-       <div onClick={()=> algoHandler({...formula , title})} className="relative overflow-hidden rounded-2xl p-4 flex flex-col hover:cursor-pointer
-      bg-gradient-to-br from-slate-900 via-slate-900/90 to-slate-950
-      border border-white/5 shadow-md
-      hover:shadow-xl hover:-translate-y-1 transition-all duration-300
+const AlgoCard = ({ formula, onSelect }: { formula: AlgoCase; onSelect: () => void }) => {
+  return (
+    <button
+      type="button"
+      onClick={onSelect}
+      aria-haspopup="dialog"
+      className="flex flex-col rounded-xl border border-line bg-canvas p-4 text-center transition duration-200 hover:-translate-y-0.5 hover:border-accent hover:shadow-raised active:translate-y-0"
+    >
+      <span className="w-full text-sm font-semibold">{formula.name}</span>
 
-      before:content-[''] before:absolute before:inset-0
-      before:bg-[radial-gradient(circle_at_top,rgba(56,189,248,0.15),transparent_40%)]
-      before:opacity-0 hover:before:opacity-100
-      before:transition-opacity before:duration-500
-    ">
-
-      <h5 className="text-sm font-semibold text-slate-200 text-center relative z-10">{formula.name}</h5>
-
-      {/* Image */}
-      {formula?.img ? (
-        <div className="flex justify-center my-4 relative z-10">
-          <img className="w-28 h-28 object-contain" src={formula.img} alt={formula.name} />
-        </div>
-      ) : (
-        <div className="grid grid-cols-5 items-center my-4 relative z-10">
-          <img className="col-span-2" src={formula.imgages.shape} alt={formula.name} />
-          <div className="flex justify-center text-slate-400">
-            <HiArrowNarrowRight />
-          </div>
-          <img className="col-span-2" src={formula.imgages.forAlgo} alt={formula.name} />
-        </div>
-      )}
+      {/* Image: the name above already describes it */}
+      <span className="my-4 flex min-h-28 w-full items-center justify-center gap-3">
+        {formula.imgages ? (
+          <>
+            <Image className="min-w-0 flex-1" src={formula.imgages.shape} alt="" width={200} height={200} />
+            <HiArrowNarrowRight aria-hidden className="shrink-0 text-muted" />
+            <Image className="min-w-0 flex-1" src={formula.imgages.forAlgo} alt="" width={200} height={200} />
+          </>
+        ) : formula.img ? (
+          <Image className="h-28 w-28 object-contain" src={formula.img} alt="" width={200} height={200} />
+        ) : (
+          <span className="text-sm text-muted">Open to see it on the cube</span>
+        )}
+      </span>
 
       {/* Algorithms */}
-      <div className="mt-auto space-y-2 relative z-10">
-        <div className="bg-slate-800/70 backdrop-blur rounded-lg py-1 text-center font-mono text-sky-400 text-sm px-2 ">
-          {(formula.algo.toComplete.join(" ")).toUpperCase()}
-        </div>
-        <div className="text-xs text-slate-400 text-center font-mono">
-          {(formula.algo.toMake.join(" ")).toUpperCase()}
-        </div>
-      </div>
-    </div>
-    );
+      <span className="mt-auto block w-full space-y-2 font-mono">
+        <span className="block rounded-lg bg-inset px-2 py-1.5 text-sm text-accent">
+          <span className="sr-only">Solve: </span>
+          {formatAlgorithm(formula.algo.toComplete)}
+        </span>
+        <span className="block text-xs text-muted">
+          <span className="sr-only">Setup: </span>
+          {formatAlgorithm(formula.algo.toMake)}
+        </span>
+      </span>
+    </button>
+  );
 };
 
 export default AlgoCard;

@@ -1,122 +1,91 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import data from "@/src/data/movementData.json";
 import { CubeViewer } from "../elements/CubeViewer";
+import PageHeader from "../elements/PageHeader";
+
+type Move = (typeof data.MOVES_DATA)[number];
+
+const groupedMoves = data.MOVES_DATA.reduce<Record<string, Move[]>>((acc, move) => {
+  (acc[move.type] ??= []).push(move);
+  return acc;
+}, {});
 
 const MovementPage = () => {
   const [replayKey, setReplayKey] = useState(0);
-  const [active, setActive] = useState<any>(null);
-  const MOVES_DATA = data.MOVES_DATA;
+  const [active, setActive] = useState<Move | null>(null);
+  const detailRef = useRef<HTMLDivElement>(null);
 
-  const groupedMoves = MOVES_DATA.reduce((acc: any, move: any) => {
-    acc[move.type] = acc[move.type] || [];
-    acc[move.type].push(move);
-    return acc;
-  }, {});
+  const select = (move: Move) => {
+    setActive(move);
+    // Below lg the detail sits above the list, so bring it into view.
+    if (!window.matchMedia("(min-width: 1024px)").matches) {
+      detailRef.current?.scrollIntoView({ block: "start" });
+    }
+  };
 
   return (
-    <div className="min-h-screen text-slate-100 px-4 py-16 bg-[#020617]">
-      <div className="max-w-7xl mx-auto space-y-12">
+    <div className="mx-auto max-w-7xl">
+      <PageHeader title="Cube Movement System" subtitle="Interactive cube notation & algorithm reading" />
 
-        {/* Header */}
-        <div className="text-center">
-          <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold">
-            Cube Movement System
-          </h1>
-          <p className="text-slate-400 mt-3">
-            Interactive cube notation & algorithm reading
-          </p>
+      <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[1fr_440px] lg:gap-10">
+        {/* DETAIL */}
+        <div ref={detailRef} aria-live="polite" className="scroll-mt-20 lg:sticky lg:top-24 lg:order-last">
+          {active ? (
+            <div className="panel p-5 sm:p-6">
+              <div className="flex items-center justify-between gap-4">
+                <h2 className="font-mono text-4xl font-bold text-accent">{active.symbol}</h2>
+                <button type="button" onClick={() => setReplayKey((k) => k + 1)} className="btn">
+                  Repeat
+                </button>
+              </div>
+
+              <p className="mt-3 text-lg font-medium">{active.name}</p>
+              <p className="mt-1 text-muted">{active.description}</p>
+
+              <dl className="my-4 flex gap-6 text-sm">
+                <div className="flex gap-2">
+                  <dt className="text-muted">Axis</dt>
+                  <dd>{active.axis}</dd>
+                </div>
+                <div className="flex gap-2">
+                  <dt className="text-muted">Type</dt>
+                  <dd>{active.type}</dd>
+                </div>
+              </dl>
+
+              <CubeViewer move={active.move} replayKey={replayKey} />
+            </div>
+          ) : (
+            <div className="flex h-40 items-center justify-center rounded-xl border border-dashed border-line text-muted lg:h-64">
+              Select a move to see it on the cube
+            </div>
+          )}
         </div>
 
-        {/* Layout */}
-        <div
-          className="
-            grid gap-10
-            lg:grid-cols-[420px_1fr]
-            lg:h-[calc(100vh-220px)]
-          "
-        >
-          {/* MOVE LIST */}
-          <div
-            className="
-              space-y-10
-              lg:overflow-y-auto
-              lg:pr-3
-              scrollbar-thin
-              scrollbar-thumb-slate-700
-              scrollbar-track-transparent
-            "
-          >
-            {Object.entries(groupedMoves).map(([type, moves]: any) => (
-              <div key={type}>
-                <h3 className="text-lg font-bold text-sky-400 mb-4 uppercase">
-                  {type}
-                </h3>
+        {/* MOVE LIST */}
+        <div className="space-y-8">
+          {Object.entries(groupedMoves).map(([type, moves]) => (
+            <section key={type} aria-labelledby={`moves-${type}`}>
+              <h2 id={`moves-${type}`} className="mb-3 text-lg font-semibold capitalize">{type}</h2>
 
-                <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
-                  {moves.map((move: any, i: number) => (
-                    <button
-                      key={i}
-                      onClick={() => setActive(move)}
-                      className={`font-mono rounded-lg py-3 transition
-                        ${
-                          active?.symbol === move.symbol
-                            ? "bg-sky-400 text-black"
-                            : "bg-slate-800 hover:bg-slate-700"
-                        }`}
-                    >
-                      {move.symbol}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* DETAIL (Fixed on Desktop) */}
-          <div className="lg:sticky lg:top-6 h-fit">
-            {active ? (
-              <div className="bg-slate-900/70 border border-white/10 rounded-2xl p-6 sm:p-8">
-                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                  <h2 className="text-4xl font-bold text-sky-400 font-mono">
-                    {active.symbol}
-                  </h2>
-
+              <div className="grid grid-cols-3 gap-2 sm:grid-cols-6 sm:gap-3">
+                {moves.map((move) => (
                   <button
-                    onClick={() => setReplayKey((k) => k + 1)}
-                    className="px-4 py-2 rounded-lg text-sm
-                      bg-sky-500/10 text-sky-400
-                      border border-sky-500/20 hover:bg-sky-500/20"
+                    key={move.symbol}
+                    type="button"
+                    onClick={() => select(move)}
+                    aria-pressed={active?.symbol === move.symbol}
+                    aria-label={`${move.symbol}, ${move.name}`}
+                    className="btn px-2 font-mono aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-on-accent"
                   >
-                    🔁 Repeat
+                    {move.symbol}
                   </button>
-                </div>
-
-                <p className="text-lg mt-4">{active.name}</p>
-                <p className="text-slate-400 mt-3">
-                  {active.description}
-                </p>
-
-                <div className="mt-6 grid grid-cols-2 gap-4 text-sm">
-                  <div className="bg-slate-800 p-3 rounded-lg">
-                    Axis: {active.axis}
-                  </div>
-                  <div className="bg-slate-800 p-3 rounded-lg">
-                    Type: {active.type}
-                  </div>
-                </div>
-
-                <div className="mt-8">
-                  <CubeViewer move={active.move} replayKey={replayKey} />
-                </div>
+                ))}
               </div>
-            ) : (
-              <div className="h-[260px] flex items-center justify-center text-slate-500 border border-dashed border-white/10 rounded-xl">
-                Select a move
-              </div>
-            )}
-          </div>
+            </section>
+          ))}
         </div>
       </div>
     </div>

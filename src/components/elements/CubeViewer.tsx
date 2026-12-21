@@ -36,6 +36,10 @@ export const CubeViewer = ({
       experimentalSetupAlg: scramble || "x2",
     });
 
+    // The player defaults to a fixed size; make it follow its container.
+    player.style.width = "100%";
+    player.style.height = "100%";
+
     containerRef.current.innerHTML = "";
     containerRef.current.appendChild(player);
     playerRef.current = player;
@@ -66,19 +70,9 @@ export const CubeViewer = ({
   }, [solve, playKey]);
 
   return (
-    <div className="w-full flex justify-center">
-      <div
-        ref={containerRef}
-        className="
-  aspect-square w-full
-  max-w-[260px] sm:max-w-[320px] md:max-w-[360px] lg:max-w-full
-  rounded-xl overflow-hidden
-  border border-white/10
-  bg-gradient-to-br from-slate-900/60 via-slate-800/40 to-slate-900/60
-  backdrop-blur-md
-  flex items-center justify-center
-"
-      />
-    </div>
+    <div
+      ref={containerRef}
+      className="mx-auto flex aspect-square w-full max-w-[360px] items-center justify-center overflow-hidden rounded-xl border border-line bg-inset"
+    />
   );
 };
